@@ -1,0 +1,2 @@
+# Este projeto usa apenas bibliotecas nativas do Python 3.10+
+# Nao ha dependencias externas a instalar

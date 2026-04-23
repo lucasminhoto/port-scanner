@@ -1,0 +1,37 @@
+# Bytecode e cache do Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+
+# Ambientes virtuais
+venv/
+.venv/
+env/
+.env/
+
+# Variaveis de ambiente
+.env
+.env.*
+
+# Distribuicao e empacotamento
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Editores
+.vscode/
+.idea/
+
+# Arquivos de sistema operacional
+.DS_Store
+Thumbs.db
+
+# Resultados de scans (nao commitar acidentalmente)
+scan_results*.json
+*.scan.json
+
+# Logs
+*.log
